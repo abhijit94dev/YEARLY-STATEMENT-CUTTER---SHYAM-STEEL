@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>YEARLY STATEMENT - SHYAM STEEL | Secured & Organized</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <div id="security-overlay">
+        <div class="lock-box">
+            <svg class="lock-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                    d="M12,17A2,2 0 0,0 14,15C14,13.89 13.1,13 12,13A2,2 0 0,0 10,15A2,2 0 0,0 12,17M18,8A2,2 0 0,1 20,10V20A2,2 0 0,1 18,22H6A2,2 0 0,1 4,20V10C4,8.89 4.9,8 6,8H7V6A5,5 0 0,1 12,1A5,5 0 0,1 17,6V8H18M12,3A3,3 0 0,0 9,6V8H15V6A3,3 0 0,0 12,3Z">
+                </path>
+            </svg>
+            <h2>App Locked</h2>
+            <p class="lock-help-text">Enter PIN to access the tool</p>
+            <input type="password" id="pin-input" placeholder="****" maxlength="10">
+            <br>
+            <button type="button" id="unlock-btn" class="unlock-button">Unlock</button>
+            <p id="pin-error">Incorrect PIN. Try again.</p>
+        </div>
+    </div>
+
+    <div id="main-app">
+        <header class="app-header">
+            <a class="brand" href="index.html" aria-label="YEARLY STATEMENT - SHYAM STEEL home">
+                <span class="brand-mark">YS</span>
+                <span>
+                    <span class="brand-title">Shyam Steel Ledger Studio</span>
+                    <span class="brand-subtitle">Secure PDF splitter</span>
+                </span>
+            </a>
+
+            <nav class="top-nav" aria-label="Project links">
+                <a href="mailto:One94community@gmail.com">Contact</a>
+                <a href="https://github.com/abhijit94dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </nav>
+        </header>
+
+        <main class="app-main">
+            <section class="hero-section" aria-labelledby="app-title">
+                <p class="eyebrow">Private browser-based processing</p>
+                <h2 id="app-title">YEARLY STATEMENT - SHYAM STEEL</h2>
+                <p class="subtitle">Extract dealer ledgers into organized ZIP folders with a clean, secure workflow.</p>
+            </section>
+
+            <section class="tool-panel" aria-label="PDF ledger extraction tool">
+                <div class="panel-topline">
+                    <div>
+                        <p class="panel-kicker">Upload mode</p>
+                        <h2>Choose your PDF source</h2>
+                    </div>
+
+                    <div class="toggle-container">
+                        <span id="single-label" class="mode-label mode-label-active">Single File</span>
+                        <label class="switch" aria-label="Toggle single or multiple PDF mode">
+                            <input type="checkbox" id="mode-toggle">
+                            <span class="slider"></span>
+                        </label>
+                        <span id="multi-label" class="mode-label">Multiple Files</span>
+                    </div>
+                </div>
+
+                <div class="upload-area" id="drop-zone" role="button" tabindex="0">
+                    <span class="upload-icon-wrap">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M14,2H6A2,2 0 0,0 4,4V20A2,2 0 0,0 6,22H18A2,2 0 0,0 20,20V8L14,2M13.5,16V19H10.5V16H8L12,12L16,16H13.5M13,9V3.5L18.5,9H13Z">
+                            </path>
+                        </svg>
+                    </span>
+                    <div class="upload-copy">
+                        <strong>Drag & drop PDF files here</strong>
+                        <span>or click anywhere in this area to browse</span>
+                    </div>
+                    <input type="file" id="pdf-upload" accept="application/pdf">
+                </div>
+
+                <div class="file-list" id="file-list-display"></div>
+
+                <button type="button" id="process-btn" disabled>Process & Extract PDFs</button>
+
+                <div id="status"></div>
+                <ul id="output-list"></ul>
+            </section>
+        </main>
+
+        <footer>
+            <div>
+                <strong>Developed by Abhijit Das</strong><br>
+                <span class="footer-meta">
+                    Contact: <a href="mailto:One94community@gmail.com">One94community@gmail.com</a> |
+                    GitHub: <a href="https://github.com/abhijit94dev" target="_blank"
+                        rel="noopener noreferrer">abhijit94dev</a>
+                </span>
+            </div>
+
+            <div class="donation-box">
+                <div class="donation-title">Support the Developer</div>
+                <div class="donation-subtitle">Donate BTC</div>
+                <div class="btc-address">bc1q92p4xzrqxz6znwgyt03jdwcr0uac073s6ueyq7</div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
