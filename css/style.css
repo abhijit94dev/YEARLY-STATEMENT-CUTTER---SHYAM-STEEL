@@ -248,7 +248,7 @@ a {
 h1 {
     max-width: 840px;
     margin: 0 auto;
-    color: var(--text-main);
+    color: var(--primary);
     font-size: clamp(40px, 7vw, 36px);
     line-height: 0.96;
     font-weight: 800;
